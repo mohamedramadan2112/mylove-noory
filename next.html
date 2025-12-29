@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="heart">❤️</div>
+
+  <h2>نوري حبيبة ميدوو</h2>
+
+  <p>
+  انتِ النهاية لعامي القديم وانتِ البداية لعامي الجديد 💖<br>
+  باقي أيام قليلة ونبدأ سنة جديدة، سنة أبدأها معك وفيك وبوجودك يا أغلى ناسي 🌸<br>
+  وانا معك أبدأ العام الجديد ويارب كل الأعوام تكون معي 🙏<br>
+  ما أُبي من الدنيا سواك، لأنك انتِ لي دنيا وضحكة وراحة وحُب ❤️<br>
+  والحمد لله أنك في حياتي يا كل حياتي 💕<br><br>
+  الله يديمك أعوام وأعوام ❤❤❤❤❤
+  </p>
+
+  <a href="#" class="btn">🎄 آخر مفاجأة 🎄</a>
+</div>
+
+<script>
+// ✨ Stars effect
+for(let i=0;i<40;i++){
+  let s=document.createElement("div");
+  s.className="star";
+  s.style.left=Math.random()*100+"vw";
+  s.style.top=Math.random()*100+"vh";
+  s.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
